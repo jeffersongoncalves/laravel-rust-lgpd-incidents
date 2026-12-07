@@ -1,0 +1,18 @@
+[package]
+name = "laravel-rust-lgpd-incidents"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "LGPD security incidents (art. 48, Res. CD/ANPD 15/2024) for Laravel for Rust: register, assess risk, ANPD and data subject notices within 3 business days, partial notice complements, overdue checks"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-lgpd-incidents"
+keywords = ["laravel", "lgpd", "incident", "anpd", "privacy"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-brazil-holidays = { git = "https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays" }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
