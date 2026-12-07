@@ -2,6 +2,10 @@
 
 # Laravel Rust LGPD Incidents
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-lgpd-incidents?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-incidents/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-lgpd-incidents/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-lgpd-incidents/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-lgpd-incidents?style=flat-square)](LICENSE.md)
+
 LGPD security incidents (art. 48, Res. CD/ANPD 15/2024) for [Laravel for Rust](https://laravel.com/rust): register an incident, assess its risk, notify the ANPD and the data subjects within 3 business days of its discovery (weekends and Brazilian national holidays skipped, via [laravel-rust-brazil-holidays](https://github.com/jeffersongoncalves/laravel-rust-brazil-holidays)), complement a partial ANPD notice within 20 business days, list what's overdue and keep the records for 5 years.
 
 Rust port of [jeffersongoncalves/laravel-lgpd-incidents](https://github.com/jeffersongoncalves/laravel-lgpd-incidents).
