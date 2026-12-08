@@ -18,7 +18,7 @@ Rust port of [jeffersongoncalves/laravel-lgpd-incidents](https://github.com/jeff
 
 ```toml
 [dependencies]
-laravel-rust-lgpd-incidents = { git = "https://github.com/jeffersongoncalves/laravel-rust-lgpd-incidents" }
+laravel-rust-lgpd-incidents = "0.1"
 ```
 
 ```rust
